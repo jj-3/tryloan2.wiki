@@ -1,14 +1,11 @@
-Request Sample
-
-curl - X POST\
-https://*****.azure-api.net/*****/recruit-web2 
+```
+POST https://*****.azure-api.net/*****/recruit-web2 HTTP/1.1
 Host: *****.azure-api.net
-  Ocp-Apim-Subscription-Key: *****
-  Ocp-Apim-Trace: true
-  -H 'Content-Type: application/json'\
-  -H 'Accept: application/json'\
-    -d '{
-          "data": {
+Ocp-Apim-Subscription-Key: *****
+Ocp-Apim-Trace: true
+Content-Type: application/json
+Accept: application/json
+        {
             "loanRequestAmount": 30000000, //Int         希望借入額
             "bonusRatio": 10, //Int                      ボーナス割合
             "interestRate": "0.02", //String             金利
@@ -30,5 +27,5 @@ Host: *****.azure-api.net
             "dateOfPreviousCompanyJoin":"20150120",      前職入社年月日
             "doubleLoan": false,  //Boolean              ローンありの場合の完済有無(完済予定あり：true ＝　ローンなし  完済予定なし：false　＝　ローンあり)
             "spousalIncome":1000000 //Int                連帯保証人の年収(半分のみ前年度年収に加算)
-          }
-       }
+        }
+```
