@@ -6,7 +6,7 @@ Ocp-Apim-Trace: true
 Content-Type: application/json
 Accept: application/json
         {
-            "loanRequestAmount": 30000000, //Int         希望借入額
+            
             "bonusRatio": 10, //Int                      ボーナス割合
             "interestRate": "0.02", //String             金利
             "lastYearSalary": 5000000, //Int             前年度年収
