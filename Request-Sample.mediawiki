@@ -1,10 +1,11 @@
 ```
-POST https://test20201008.azure-api.net/tryloan/simulation HTTP/1.1
-Host: test20201008.azure-api.net
-Ocp-Apim-Subscription-Key: ddc2f072f56e40258584865aced08fbe
+POST  https://tryloanapi.azure-api.net/tryloan/recruit-web2 HTTP/1.1
+Host: tryloanapi.azure-api.net
+Ocp-Apim-Subscription-Key: a89be4a34b6a4fce87edad8553e16bde
 Ocp-Apim-Trace: true
 Content-Type: application/json
 Accept: application/json
+
         {
             
             "bonusRatio": 10, //Int                      ボーナス割合
